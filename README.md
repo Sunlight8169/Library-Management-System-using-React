@@ -1,21 +1,80 @@
-<<<<<<< HEAD
-# Library-Management-System-using-React
-A React-based Library Management System with role-based access (Admin/User), including modules for maintenance, transactions, and reports.
-=======
-# React + Vite
+# 📚 Library Management System (React)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A Library Management System developed using **React.js** as part of a selection task.  
+The application simulates real-world library operations with role-based access for Admin and User.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Features
 
-## React Compiler
+### 🔐 Role-Based Login
+- Admin and User login supported
+- Admin → Full access (Maintenance, Reports, Transactions)
+- User → Limited access (Reports and Transactions only)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+### 🛠️ Maintenance Module (Admin Only)
+- Add Membership
+- Update Membership
+- Add Book / Movie
+- Update Book / Movie
+- User Management
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
->>>>>>> aee70c6 (Initial commit - Library Management System (React))
+---
+
+### 🔄 Transactions Module
+- Check Book Availability
+- Search Results
+- Book Issue
+- Return Book
+- Fine Payment
+
+---
+
+### 📊 Reports Module
+- Master List of Books
+- Master List of Movies
+- Master List of Memberships
+- Active Issues
+- Overdue Returns
+- Pending Issue Requests
+
+---
+
+### 📈 Chart Section
+- Displays system flowchart (as image)
+- Accessible by both Admin and User
+
+---
+
+## 🧰 Tech Stack
+
+- React.js
+- React Router DOM
+- JavaScript (ES6)
+- HTML5
+- CSS3
+
+---
+
+## ⚙️ How to Run
+
+```bash
+npm install
+npm run dev
+
+
+⚠️ Assumptions
+All data is handled using dummy/static data (no backend integration)
+Book names, member details, and other records are assumed for demonstration purposes
+Validation is implemented at a basic level as per requirements
+Fine calculation is simulated (not dynamically computed)
+Chart is displayed as a static image (screenshot of flowchart)
+No database is connected; system is UI-based only
+
+📌 Notes
+The project focuses on functionality and flow rather than advanced UI design
+Designed to match the given flowchart and requirements of the assignment
+
+
